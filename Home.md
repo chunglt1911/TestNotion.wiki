@@ -1,1 +1,1 @@
-Welcome to the TestNotion wiki!
+* 仕様書 : [Link](https://github.com/chunglt1911/TestNotion/wiki/%E4%BB%95%E6%A7%98)
